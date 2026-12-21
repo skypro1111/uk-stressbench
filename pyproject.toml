@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uk-stressbench"
+version = "1.0.0"
+description = "UK-StressBench v1: Open multi-axis Ukrainian word stress benchmark (strict single-stress TTS mode, 7 suites, 2,921 items, 7,371 targets)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Serhii Kravchenko"}]
+keywords = ["ukrainian", "word-stress", "accentuation", "benchmark", "tts", "nlp", "homographs"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/skypro1111/uk-stressbench"
+Repository = "https://github.com/skypro1111/uk-stressbench"
+Dataset = "https://huggingface.co/datasets/skypro1111/uk-stressbench"
+
+[project.scripts]
+uk-stressbench-eval = "uk_stressbench.eval:main"
+uk-stressbench-leak = "uk_stressbench.check_leakage:main"
+
+[tool.setuptools.packages.find]
+include = ["uk_stressbench*"]
