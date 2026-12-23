@@ -260,6 +260,12 @@ Evaluated out-of-the-box on the sealed `data/uk_stressbench_v1.jsonl` (`2,921` i
 
 ---
 
+## Changelog
+
+- **v1.0.1 (2026-12-23):** ULIF/Goroh normative refinements to 19 target labels (texts and item counts unchanged): `високошви'дкісний/-а` (`×5`), official doublets `ви'конання / викона'ння` (`×4`), `неви'конання / невикона'ння` (`×2`), `по-ново'му / по-но'вому` (`×3`), `ґа'зда / ґазда'` (`×1`, `rob_ghe_to_he_0115`), and accepted surname variants for `Сидоренко` (`×4`). Updated `data/manifest.sha256`.
+
+---
+
 ## Citation & License
 
 - **Dataset (`data/`):** `CC-BY-4.0` ([DATA_LICENSE](DATA_LICENSE))
