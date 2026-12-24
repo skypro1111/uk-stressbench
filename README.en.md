@@ -262,6 +262,7 @@ Evaluated out-of-the-box on the sealed `data/uk_stressbench_v1.jsonl` (`2,921` i
 
 ## Changelog
 
+- **v1.0.2 (2026-12-24):** fixed 7 dictionary-verified (ULIF / SUM-11 / Orthography-2019) defects (item count `2,921` and target count `7,371` unchanged): inserted missing comma in `disc_dialogue_qa_само_s2` (`— Так, само й загоїлося...`), removed accidental numeral collision in `disc_cataphora_lookahead_моря_s2` (`На третій сторінці моря...`), enabled normative doublets in `unamb_dialogue_0437` (`то'го / того'`), `unamb_legal_0169` (`усьо'го / усього'`), `unamb_dialogue_0478` (`ви'кликати / виклика'ти`), `unamb_science_0284` (`впе'вненіше / впевнені'ше`), and `rob_caps_0059` (`СЕ'ЛИЩІ / СЕЛИ'ЩІ`, `kind: doublet`). Updated `data/manifest.sha256`.
 - **v1.0.1 (2026-12-23):** ULIF/Goroh normative refinements to 19 target labels (texts and item counts unchanged): `високошви'дкісний/-а` (`×5`), official doublets `ви'конання / викона'ння` (`×4`), `неви'конання / невикона'ння` (`×2`), `по-ново'му / по-но'вому` (`×3`), `ґа'зда / ґазда'` (`×1`, `rob_ghe_to_he_0115`), and accepted surname variants for `Сидоренко` (`×4`). Updated `data/manifest.sha256`.
 
 ---
